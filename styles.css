@@ -741,12 +741,13 @@ h1 {
 }
 
 .workbench-post h3 a {
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-color: #357f74;
+  text-underline-offset: 0.16em;
 }
 
 .workbench-post h3 a:hover {
-  text-decoration: underline;
-  text-decoration-color: var(--teal);
+  text-decoration-thickness: 2px;
 }
 
 .workbench-post p {
