@@ -709,20 +709,49 @@ h1 {
 }
 
 .workbench-inner {
-  display: flex;
-  gap: 2rem;
-  align-items: end;
-  justify-content: space-between;
+  display: grid;
+  gap: clamp(2.25rem, 5vw, 3.75rem);
 }
 
 .workbench h2 {
-  margin: 0.75rem 0 0;
+  margin: 0;
   font-size: clamp(2.25rem, 5vw, 3.8rem);
   letter-spacing: -0.035em;
 }
 
+.workbench-posts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.workbench-post {
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--line);
+}
+
+.workbench-post h3 {
+  margin: 0 0 0.85rem;
+  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+  letter-spacing: -0.025em;
+}
+
+.workbench-post h3 a {
+  text-decoration: none;
+}
+
+.workbench-post h3 a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--teal);
+}
+
+.workbench-post p {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
 .workbench-link {
-  flex: none;
+  justify-self: start;
   padding-bottom: 0.35rem;
   color: var(--ink);
   font-size: 0.88rem;
@@ -1163,9 +1192,8 @@ h1 {
     grid-template-columns: 1fr;
   }
 
-  .workbench-inner {
-    align-items: flex-start;
-    flex-direction: column;
+  .workbench-posts {
+    grid-template-columns: 1fr;
   }
 
   .project-card {
